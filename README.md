@@ -1,16 +1,48 @@
-# React + Vite
+# Portfolio — Partish Palkritwar
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Personal developer portfolio featuring an interactive generative wave backdrop, pixel-art mascot companions, custom cursor, and scroll-snap single-page navigation.
 
-Currently, two official plugins are available:
+**Live Site:** https://main-portfolio-olive-chi.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Built with React, Vite, Tailwind CSS v4, and Framer Motion, this portfolio presents my background, technical stack, featured engineering projects, and direct contact workflow inside a full-viewport scroll-snap layout (`#home`, `#about`, `#skills`, `#projects`, `#contact`).
 
-## Expanding the ESLint configuration
+## Key Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Interactive Wave Backdrop (`Waves.jsx`):** Full-screen animated canvas field reacting smoothly to cursor movement.
+- **Custom Cursor & Pixel Companion Theme:** Custom cursor styling paired with custom pixel-art mascot sprites (`question-pixel`, `crazy-pixel`, `heart-pixel`, `naughty-pixel`, and walking animation frames) and display typography (`Bebas Neue`, `Boldonse`, `Pixelify Sans`).
+- **Scroll-Snap Section Architecture:** Dedicated full-screen sections for Landing, About, Skills (Frontend, Backend, Tools & DevOps, Languages), Projects, and Contact.
+- **Filterable Project Showcase (`portfolioData.js`):** Filter featured builds across `All`, `Professional`, and `Personal` categories, including ARES, Laya, Orators Society, The Archivist, and Driver Drowsiness Detector.
+- **Direct Contact Form:** Integrated contact submission powered by Web3Forms.
+
+## Tech Stack
+
+- **Frontend:** React 19, Vite, Tailwind CSS v4 (`@tailwindcss/vite`), Framer Motion
+- **Deployment:** Vercel
+
+## Project Structure
+
+```text
+Main-Portfolio/
+├── public/                 # Favicon, OG preview, touch icons
+├── src/
+│   ├── assets/             # Pixel-art sprites and character frames
+│   ├── components/         # Navbar, Landing, About, Skills, Projects,
+│   │                       # Contact, Footer, Waves, CustomCursor
+│   ├── constants/          # portfolioData.js, animations.js
+│   ├── hooks/              # useIsMobile.js
+│   └── styles/             # index.css, landing.css, theme.css
+└── package.json
+```
+
+## Quick Start
+
+```bash
+npm install
+npm run dev      # Start development server
+npm run build    # Production build
+npm run lint     # Run ESLint
+```
