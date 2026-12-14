@@ -32,7 +32,7 @@ export const projects = [
     desc: 'Real-time computer vision system that monitors driver facial landmarks and eye aspect ratios via webcam, sounding an alert upon fatigue detection. Awarded 1st Prize at Science Fair.',
     tech: ['Python', 'OpenCV', 'Computer Vision'],
     category: 'personal',
-    link: 'https://github.com/PartishThero/Driver-Drowsiness',
+    link: 'https://github.com/partishh/Driver-Drowsiness',
   },
   {
     id: 2,
@@ -40,7 +40,7 @@ export const projects = [
     desc: 'Aesthetic personal knowledge management and digital workspace featuring custom subject archives, modular clause tracking, active-recall review, and an AI study assistant.',
     tech: ['React', 'Supabase', 'Tailwind CSS', 'Framer Motion'],
     category: 'personal',
-    link: 'https://github.com/PartishThero/The-Archivist',
+    link: 'https://github.com/partishh/The-Archivist',
   },
   {
     id: 3,
@@ -48,7 +48,7 @@ export const projects = [
     desc: 'Planetary science and EVA decision-support platform built for the NASA Space Apps Challenge 2026. Integrates NASA WMTS satellite maps with an 8-directional A* routing engine to navigate Gale Crater.',
     tech: ['React', 'Leaflet', 'A* Algorithm', 'NASA APIs'],
     category: 'professional',
-    link: 'https://github.com/PartishThero/ares',
+    link: 'https://github.com/partishh/ares',
   },
   {
     id: 4,
@@ -56,7 +56,7 @@ export const projects = [
     desc: 'Tactile spatial music exploration platform presenting vinyl records on an infinite 2D canvas with pan-and-zoom controls, crate organization, and range-based HTTP 206 audio streaming.',
     tech: ['React', 'Node.js', 'Express', 'MongoDB'],
     category: 'personal',
-    link: 'https://github.com/PartishThero/laya',
+    link: 'https://github.com/partishh/laya',
   },
   {
     id: 5,
@@ -64,7 +64,7 @@ export const projects = [
     desc: 'Interactive web experience for The Orators Society featuring fluid kinetic typography, WebGL/OGL shaders, Lenis smooth scrolling, and Supabase-backed event archives.',
     tech: ['React', 'WebGL', 'GSAP', 'Lenis', 'Supabase'],
     category: 'professional',
-    link: 'https://github.com/PartishThero/orators-society',
+    link: 'https://github.com/partishh/orators-society',
   },
 ];
 
@@ -98,7 +98,7 @@ export const contactInfo = {
   location: 'Bangalore, India',
   web3formsKey: 'ebef00c6-caeb-4f1d-8265-4ec3b0f4e5d4',
   socials: [
-    { label: 'GitHub', href: 'https://github.com/PartishThero' },
+    { label: 'GitHub', href: 'https://github.com/partishh' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/partish-palkritwar-b74a74376/' },
   ],
 };
